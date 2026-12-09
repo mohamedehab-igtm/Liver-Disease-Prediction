@@ -1,0 +1,6 @@
+streamlit
+pandas
+joblib
+# مهم: اكتب هنا نفس نسخة scikit-learn اللي دربت بيها الموديل على جهازك
+# (شغّل: pip show scikit-learn) مثلاً:  scikit-learn==1.5.2
+scikit-learn
