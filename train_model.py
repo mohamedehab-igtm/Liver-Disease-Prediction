@@ -1,13 +1,4 @@
-"""
-تدريب موديل الكبد وحفظه في models/best_model.joblib
 
-نفس خطوات الـ notebooks بتاعتك (EDA.ipynb) مع تعديلين مهمين:
-  1) إزالة التكرار بعد ما بنشيل Age و Gender (لأن صفوف كتير بتبقى متطابقة بعدها).
-  2) الـ imputer والـ scaler جوه الـ Pipeline عشان نفس المعالجة تتطبق في التطبيق.
-
-التشغيل:
-    python train_model.py --data Liver.csv
-"""
 import argparse
 from pathlib import Path
 
