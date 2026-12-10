@@ -4,7 +4,7 @@ import joblib
 import pandas as pd
 import streamlit as st
 
-MODEL_PATH = Path(__file__).parent / "models" / "best_model.joblib"
+MODEL_PATH = Path(__file__).parent / "best_model.joblib"
 
 # (column name used when the model was trained, label, min, max, default, step)
 FEATURES = [
